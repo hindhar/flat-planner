@@ -1,0 +1,2 @@
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">import{TEX}from"./textures.js";const S=(c,q)=>c.toDataURL("image/webp",q),o={};for(const k in TEX){const t=TEX[k]();if(t.map){o[k+"-c"]=S(t.map.image,.86);o[k+"-n"]=S(t.normalMap.image,.84);o[k+"-r"]=S(t.roughnessMap.image,.6)}else o[k]=S(t.image,.86)}window.OUT=o;</script>

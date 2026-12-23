@@ -1,0 +1,14 @@
+# only the website is tracked; photos and working files are kept elsewhere
+/*
+!/.gitignore
+!/.vercelignore
+!/README.md
+!/vercel.json
+!/check.mjs
+!/site/
+/site/dev/
+/site/.vercelignore
+/site/vercel.json
+.DS_Store
+.env*
+.vercel
