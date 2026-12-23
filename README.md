@@ -32,6 +32,8 @@ Sizes come from the estate agent's floor plan and photos, so treat them as good 
 
 Anything pushed to `main` goes live by itself, usually within a minute.
 
+Try changes on your own computer first (see above).
+
 Before publishing, Vercel runs `check.mjs`. It stops if the code has a typo, a room picture is missing, or a name, address, email or phone number has slipped in. If it stops, the old version stays live. To try it yourself: `node check.mjs`.
 
 This repo is public. Don't add photos of the flat, addresses or names here: they go in the private photos repo.
